@@ -1,0 +1,275 @@
+{
+  "pages": [
+    {
+      "elements": [
+        {
+          "reference": "drugClass",
+          "type": "dropdown",
+          "label": "Select the drug class",
+          "options": [
+            {
+              "label": "CGRP inhibitor",
+              "value": "CGRP inhibitor"
+            },
+            {
+              "label": "Calcineurin inhibitor",
+              "value": "Calcineurin inhibitor"
+            },
+            {
+              "label": "NRTI combination",
+              "value": "NRTI combination"
+            },
+            {
+              "label": "Complement inhibitor",
+              "value": "Complement inhibitor"
+            },
+            {
+              "label": "DPP-4 inhibitor",
+              "value": "DPP-4 inhibitor"
+            },
+            {
+              "label": "IL-12/23 inhibitor",
+              "value": "IL-12/23 inhibitor"
+            },
+            {
+              "label": "IL-17A inhibitor",
+              "value": "IL-17A inhibitor"
+            },
+            {
+              "label": "IL-17A/F inhibitor",
+              "value": "IL-17A/F inhibitor"
+            },
+            {
+              "label": "Vitamin B12",
+              "value": "Vitamin B12"
+            },
+            {
+              "label": "Iron preparation",
+              "value": "Iron preparation"
+            },
+            {
+              "label": "IL-23 inhibitor",
+              "value": "IL-23 inhibitor"
+            },
+            {
+              "label": "IL-4/IL-13 inhibitor",
+              "value": "IL-4/IL-13 inhibitor"
+            },
+            {
+              "label": "JAK inhibitor",
+              "value": "JAK inhibitor"
+            },
+            {
+              "label": "JAK1 inhibitor",
+              "value": "JAK1 inhibitor"
+            },
+            {
+              "label": "ARNI",
+              "value": "ARNI"
+            },
+            {
+              "label": "Heart rate lowering agent",
+              "value": "Heart rate lowering agent"
+            },
+            {
+              "label": "P2Y12 inhibitor",
+              "value": "P2Y12 inhibitor"
+            },
+            {
+              "label": "PCSK9 inhibitor",
+              "value": "PCSK9 inhibitor"
+            },
+            {
+              "label": "Proton pump inhibitor",
+              "value": "Proton pump inhibitor"
+            },
+            {
+              "label": "SGLT2 inhibitor",
+              "value": "SGLT2 inhibitor"
+            },
+            {
+              "label": "SGLT2 inhibitor + Metformin",
+              "value": "SGLT2 inhibitor + Metformin"
+            },
+            {
+              "label": "Sclerostin inhibitor",
+              "value": "Sclerostin inhibitor"
+            },
+            {
+              "label": "Glycopeptide antibiotic",
+              "value": "Glycopeptide antibiotic"
+            },
+            {
+              "label": "TNF-alpha inhibitor",
+              "value": "TNF-alpha inhibitor"
+            },
+            {
+              "label": "TSLP inhibitor",
+              "value": "TSLP inhibitor"
+            },
+            {
+              "label": "Tyrosine kinase inhibitor",
+              "value": "Tyrosine kinase inhibitor"
+            }
+          ]
+        },
+        {
+          "reference": "CGRPinhibitor_followUp",
+          "type": "text",
+          "label": "Response to CGRP inhibitor",
+          "showIf": "@drugClass == 'CGRP inhibitor'"
+        },
+        {
+          "reference": "Calcineurininhibitor_followUp",
+          "type": "text",
+          "label": "Response to Calcineurin inhibitor",
+          "showIf": "@drugClass == 'Calcineurin inhibitor'"
+        },
+        {
+          "reference": "NRTIcombination_followUp",
+          "type": "text",
+          "label": "Response to NRTI combination",
+          "showIf": "@drugClass == 'NRTI combination'"
+        },
+        {
+          "reference": "Complementinhibitor_followUp",
+          "type": "text",
+          "label": "Response to Complement inhibitor",
+          "showIf": "@drugClass == 'Complement inhibitor'"
+        },
+        {
+          "reference": "DPP-4inhibitor_followUp",
+          "type": "text",
+          "label": "Response to DPP-4 inhibitor",
+          "showIf": "@drugClass == 'DPP-4 inhibitor'"
+        },
+        {
+          "reference": "IL-12/23inhibitor_followUp",
+          "type": "text",
+          "label": "Response to IL-12/23 inhibitor",
+          "showIf": "@drugClass == 'IL-12/23 inhibitor'"
+        },
+        {
+          "reference": "IL-17Ainhibitor_followUp",
+          "type": "text",
+          "label": "Response to IL-17A inhibitor",
+          "showIf": "@drugClass == 'IL-17A inhibitor'"
+        },
+        {
+          "reference": "IL-17A/Finhibitor_followUp",
+          "type": "text",
+          "label": "Response to IL-17A/F inhibitor",
+          "showIf": "@drugClass == 'IL-17A/F inhibitor'"
+        },
+        {
+          "reference": "VitaminB12_followUp",
+          "type": "text",
+          "label": "Response to Vitamin B12",
+          "showIf": "@drugClass == 'Vitamin B12'"
+        },
+        {
+          "reference": "Ironpreparation_followUp",
+          "type": "text",
+          "label": "Response to Iron preparation",
+          "showIf": "@drugClass == 'Iron preparation'"
+        },
+        {
+          "reference": "IL-23inhibitor_followUp",
+          "type": "text",
+          "label": "Response to IL-23 inhibitor",
+          "showIf": "@drugClass == 'IL-23 inhibitor'"
+        },
+        {
+          "reference": "IL-4/IL-13inhibitor_followUp",
+          "type": "text",
+          "label": "Response to IL-4/IL-13 inhibitor",
+          "showIf": "@drugClass == 'IL-4/IL-13 inhibitor'"
+        },
+        {
+          "reference": "JAKinhibitor_followUp",
+          "type": "text",
+          "label": "Response to JAK inhibitor",
+          "showIf": "@drugClass == 'JAK inhibitor'"
+        },
+        {
+          "reference": "JAK1inhibitor_followUp",
+          "type": "text",
+          "label": "Response to JAK1 inhibitor",
+          "showIf": "@drugClass == 'JAK1 inhibitor'"
+        },
+        {
+          "reference": "ARNI_followUp",
+          "type": "text",
+          "label": "Response to ARNI",
+          "showIf": "@drugClass == 'ARNI'"
+        },
+        {
+          "reference": "Heartrateloweringagent_followUp",
+          "type": "text",
+          "label": "Response to Heart rate lowering agent",
+          "showIf": "@drugClass == 'Heart rate lowering agent'"
+        },
+        {
+          "reference": "P2Y12inhibitor_followUp",
+          "type": "text",
+          "label": "Response to P2Y12 inhibitor",
+          "showIf": "@drugClass == 'P2Y12 inhibitor'"
+        },
+        {
+          "reference": "PCSK9inhibitor_followUp",
+          "type": "text",
+          "label": "Response to PCSK9 inhibitor",
+          "showIf": "@drugClass == 'PCSK9 inhibitor'"
+        },
+        {
+          "reference": "Protonpumpinhibitor_followUp",
+          "type": "text",
+          "label": "Response to Proton pump inhibitor",
+          "showIf": "@drugClass == 'Proton pump inhibitor'"
+        },
+        {
+          "reference": "SGLT2inhibitor_followUp",
+          "type": "text",
+          "label": "Response to SGLT2 inhibitor",
+          "showIf": "@drugClass == 'SGLT2 inhibitor'"
+        },
+        {
+          "reference": "SGLT2inhibitorPlusMetformin_followUp",
+          "type": "text",
+          "label": "Response to SGLT2 inhibitor + Metformin",
+          "showIf": "@drugClass == 'SGLT2 inhibitor + Metformin'"
+        },
+        {
+          "reference": "Sclerostininhibitor_followUp",
+          "type": "text",
+          "label": "Response to Sclerostin inhibitor",
+          "showIf": "@drugClass == 'Sclerostin inhibitor'"
+        },
+        {
+          "reference": "Glycopeptideantibiotic_followUp",
+          "type": "text",
+          "label": "Response to Glycopeptide antibiotic",
+          "showIf": "@drugClass == 'Glycopeptide antibiotic'"
+        },
+        {
+          "reference": "TNF-alphainhibitor_followUp",
+          "type": "text",
+          "label": "Response to TNF-alpha inhibitor",
+          "showIf": "@drugClass == 'TNF-alpha inhibitor'"
+        },
+        {
+          "reference": "TSLPinhibitor_followUp",
+          "type": "text",
+          "label": "Response to TSLP inhibitor",
+          "showIf": "@drugClass == 'TSLP inhibitor'"
+        },
+        {
+          "reference": "Tyrosinekinaseinhibitor_followUp",
+          "type": "text",
+          "label": "Response to Tyrosine kinase inhibitor",
+          "showIf": "@drugClass == 'Tyrosine kinase inhibitor'"
+        }
+      ]
+    }
+  ]
+}
